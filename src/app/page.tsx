@@ -87,7 +87,7 @@ export default function LandingPage() {
           href: "tel:+13472376420",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/beautiful-shot-stone-building-with-lovely-yard-blue-sky-punta-de-lobos-chile_181624-13685.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/beautiful-shot-stone-building-with-lovely-yard-blue-sky-punta-de-lobos-chile_181624-13685.jpg?_wi=1"
       imageAlt="Lush green lawn with professional landscaping equipment"
       mediaAnimation="slide-up"
       avatars={[
@@ -169,7 +169,7 @@ export default function LandingPage() {
         {
           title: "Weekly Lawn Mowing",
           description: "Keep your lawn perfectly manicured with our regular, noiseless electric mowing service. Enjoy a consistently neat appearance.",
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-creative-male-gardener-shaping-spiral-from-thuja-with-hedge-trimmer-back-yard-side-view_7502-10484.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/happy-creative-male-gardener-shaping-spiral-from-thuja-with-hedge-trimmer-back-yard-side-view_7502-10484.jpg?_wi=1",
           imageAlt: "Electric lawn mower in action",
         },
         {
@@ -346,7 +346,7 @@ export default function LandingPage() {
           button: {
             text: "Choose Premium",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-shot-stone-building-with-lovely-yard-blue-sky-punta-de-lobos-chile_181624-13685.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-shot-stone-building-with-lovely-yard-blue-sky-punta-de-lobos-chile_181624-13685.jpg?_wi=2",
           imageAlt: "Outdoor with circle chair",
         },
         {
@@ -363,7 +363,7 @@ export default function LandingPage() {
           button: {
             text: "Get Custom Quote",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-creative-male-gardener-shaping-spiral-from-thuja-with-hedge-trimmer-back-yard-side-view_7502-10484.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/happy-creative-male-gardener-shaping-spiral-from-thuja-with-hedge-trimmer-back-yard-side-view_7502-10484.jpg?_wi=2",
           imageAlt: "Outdoor with circle chair",
         },
       ]}
